@@ -1,5 +1,5 @@
 # ---------------------------------------------------------
-# IMPORT REQUIRED LIBRARIES
+# IMPORT REQUIRED LIBRARIES REQUIRED FOR THE APPLICATION
 # ---------------------------------------------------------
 
 # Import required modules from Flask
